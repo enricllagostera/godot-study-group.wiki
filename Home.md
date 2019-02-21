@@ -6,7 +6,7 @@ It is a free and open-source game engine and editor. It has tons of different fe
 
 There are a few good reasons for trying out Godot:
 
-- So many tools used for making games are proprietary and/or closed-source (*coff*, *coff*, Unity, Unreal, Game Maker, Construct, *coff*, *coff*). They have complex licensing and use terms and can also change them any time. Being less dependent on closed / commercial tools can increase our autonomy as creators. This is specially crucial if we want to support different wgames and different ways of making them.
+- So many tools used for making games are proprietary and/or closed-source (*coff*, *coff*, Unity, Unreal, Game Maker, Construct, *coff*, *coff*). They have complex licensing and use terms and can also change them any time. Being less dependent on closed / commercial tools can increase our autonomy as creators. This is specially crucial if we want to support different games and different ways of making them.
 - It is a quite complete tool, with [many features](https://godotengine.org/features) and support to a variety of ways of solving design problems.
 - Godot has a [growing community of people](https://godotengine.org/community) using it and creating documentation, guides and information on how to use and extend it. This is pretty important when learning and using a tool, so we can find answers and share knowledge.
 -  Godot started out as a project in Argentina, and has shown a consistent practice of supporting localization and internationalization. It's important to support tools created outside North America / Europe. 
