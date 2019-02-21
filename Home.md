@@ -2,6 +2,8 @@
 
 It is a free and open-source game engine and editor. It has tons of different features and can export games for multiple platforms. It supports making both 2D and 3D games and has some cool design ideas on how to organize game projects. You can download and try it on [here](https://godotengine.org/).
 
+[[/images/godot-interface.png|A screenshot of Godot editor interface.]]
+
 ### Why study it?
 
 There are a few good reasons for trying out Godot:
