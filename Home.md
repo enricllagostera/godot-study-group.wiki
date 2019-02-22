@@ -16,6 +16,8 @@ There are a few good reasons for trying out Godot:
 
 ### Practical things
 
-The study group meetings will take place on  Wednesdays from 2-4pm at the TAG Lab on Concordia University. It is open to TAG members, but if you aren't and would like to attend, let me know (email: enricllagostera@gmailcom). The repository with materials that are created will be posted here with an open license / access.
+The study group meetings will take place on  Wednesdays from 2-4pm at the TAG Lab on Concordia University. Initially, the meetings are open to TAG members, but if you would like to attend and are not a TAG member, let me know (email: enricllagostera@gmailcom). This could definitely change depending on what participants want.
+
+The materials and notes from the study group meetings and projects will be posted here with an open license / access.
 
 
