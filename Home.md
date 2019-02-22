@@ -13,3 +13,9 @@ There are a few good reasons for trying out Godot:
 - While it is a scripting-heavy tool, it does provide features like visual scripting and a variety of plugins that can make it more approachable.
 - Godot has a [growing community of people](https://godotengine.org/community) using it and creating documentation, guides and information on how to use and extend it. This is pretty important when learning and using a tool, so we can find answers and share knowledge.
 -  Godot started out as a project in Argentina, and has shown a consistent practice of supporting localization and internationalization. It's important to support tools created outside North America / Europe. 
+
+### Practical things
+
+The study group meetings will take place on  Wednesdays from 2-4pm at the TAG Lab on Concordia University. It is open to TAG members, but if you aren't and would like to attend, let me know (email: enricllagostera@gmailcom). The repository with materials that are created will be posted here with an open license / access.
+
+
