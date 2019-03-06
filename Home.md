@@ -22,6 +22,6 @@ The materials and notes from the study group meetings and projects will be poste
 
 ### List of study sessions
 
-- [[2019-02-27-Session-01]]
+- [[2019 02 27 Session 01]]
 
 
