@@ -20,4 +20,8 @@ The study group meetings will take place on  Wednesdays from 2-4pm at the TAG La
 
 The materials and notes from the study group meetings and projects will be posted here with an open license / access.
 
+### List of study sessions
+
+- [[2019-02-27-Session-01]]
+
 
